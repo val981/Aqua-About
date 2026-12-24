@@ -1,0 +1,37 @@
+/* Localizable.strings — Español */
+
+/* Fenêtre */
+"window.title" = "Acerca de este Mac";
+
+/* En-tête */
+"version.label" = "Versión %@";
+
+/* Boutons */
+"button.software_update" = "Actualización de software...";
+"button.more_info" = "Más información...";
+
+/* Libellés des lignes d'information */
+"label.processor" = "Procesador";
+"label.memory" = "Memoria";
+"label.storage" = "Almacenamiento";
+"label.displays" = "Pantallas";
+"label.startup_disk" = "Disco de arranque";
+
+/* Stockage : gabarit « X disponibles de Y » */
+"storage.available_of_total" = "%@ disponibles de %@";
+
+/* Copyright */
+"copyright" = "TM y © 1983–2026 Apple Inc. Todos los derechos reservados.";
+
+/* Unités */
+"unit.gigabyte" = "GB";
+"unit.megabyte" = "MB";
+
+/* Menús */
+"menu.quit" = "Salir de Aqua About";
+"menu.window" = "Ventana";
+"menu.close" = "Cerrar";
+"menu.minimize" = "Minimizar";
+
+/* Valeur non détectée */
+"value.unknown" = "Desconocido";

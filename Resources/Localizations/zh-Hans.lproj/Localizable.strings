@@ -1,0 +1,37 @@
+/* Localizable.strings — 中文（简体） */
+
+/* 窗口 */
+"window.title" = "关于本机";
+
+/* 页眉 */
+"version.label" = "版本 %@";
+
+/* 按钮 */
+"button.software_update" = "软件更新...";
+"button.more_info" = "更多信息...";
+
+/* 信息行标签 */
+"label.processor" = "处理器";
+"label.memory" = "内存";
+"label.storage" = "存储";
+"label.displays" = "显示器";
+"label.startup_disk" = "启动磁盘";
+
+/* 存储空间：模板「可用 %@，共 %@」 */
+"storage.available_of_total" = "可用 %@，共 %@";
+
+/* 版权 */
+"copyright" = "TM 和 © 1983–2026 Apple Inc. 保留所有权利。";
+
+/* 单位 */
+"unit.gigabyte" = "GB";
+"unit.megabyte" = "MB";
+
+/* 菜单 */
+"menu.quit" = "退出 Aqua About";
+"menu.window" = "窗口";
+"menu.close" = "关闭";
+"menu.minimize" = "最小化";
+
+/* Valeur non détectée */
+"value.unknown" = "未知";

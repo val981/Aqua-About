@@ -1,0 +1,37 @@
+/* Localizable.strings — Français (langue source) */
+
+/* Fenêtre */
+"window.title" = "À propos de ce Mac";
+
+/* En-tête */
+"version.label" = "Version %@";
+
+/* Boutons */
+"button.software_update" = "Mise à jour logicielle...";
+"button.more_info" = "Plus d'infos...";
+
+/* Libellés des lignes d'information */
+"label.processor" = "Processeur";
+"label.memory" = "Mémoire";
+"label.storage" = "Stockage";
+"label.displays" = "Moniteurs";
+"label.startup_disk" = "Disque de démarrage";
+
+/* Stockage : gabarit « X restants sur Y » (formulation de Snow Leopard) */
+"storage.available_of_total" = "%@ restants sur %@";
+
+/* Copyright */
+"copyright" = "TM et © 1983–2026 Apple Inc. Tous droits réservés.";
+
+/* Unités */
+"unit.gigabyte" = "Go";
+"unit.megabyte" = "Mo";
+
+/* Menus */
+"menu.quit" = "Quitter Aqua About";
+"menu.window" = "Fenêtre";
+"menu.close" = "Fermer";
+"menu.minimize" = "Réduire";
+
+/* Valeur non détectée */
+"value.unknown" = "Inconnu";

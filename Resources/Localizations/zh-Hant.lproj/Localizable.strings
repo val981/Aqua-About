@@ -1,0 +1,37 @@
+/* Localizable.strings — 中文（繁體） */
+
+/* 視窗 */
+"window.title" = "關於這台 Mac";
+
+/* 頁眉 */
+"version.label" = "版本 %@";
+
+/* 按鈕 */
+"button.software_update" = "軟體更新...";
+"button.more_info" = "更多資訊...";
+
+/* 資訊行標籤 */
+"label.processor" = "處理器";
+"label.memory" = "記憶體";
+"label.storage" = "儲存空間";
+"label.displays" = "顯示器";
+"label.startup_disk" = "啟動磁碟";
+
+/* 儲存空間：模板「可用 %@，共 %@」 */
+"storage.available_of_total" = "可用 %@，共 %@";
+
+/* 版權 */
+"copyright" = "TM 和 © 1983–2026 Apple Inc. 保留所有權利。";
+
+/* 單位 */
+"unit.gigabyte" = "GB";
+"unit.megabyte" = "MB";
+
+/* 選單 */
+"menu.quit" = "結束 Aqua About";
+"menu.window" = "視窗";
+"menu.close" = "關閉";
+"menu.minimize" = "縮到最小";
+
+/* Valeur non détectée */
+"value.unknown" = "未知";
